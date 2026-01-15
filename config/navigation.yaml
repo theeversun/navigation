@@ -1,0 +1,7 @@
+categories:
+- name: 公共运维系统
+  sites:
+  - name: 蓝鲸系统
+    url: https://lanjing.com/
+    icon: /icons/lanjing.ico
+

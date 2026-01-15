@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  nav-site:
+    build: .
+    container_name: navigation-site
+    ports:
+      - "80:80"
+    volumes:
+      # 配置文件持久化
+      - ./config/navigation.yaml:/etc/webstack/config/navigation.yaml
+      # 图标目录持久化
+      - ./html/icons:/usr/share/nginx/html/icons
+    environment:
+      - CONFIG_PATH=/etc/webstack/config/navigation.yaml
+      - ICONS_DIR=/usr/share/nginx/html/icons
+    restart: unless-stopped
